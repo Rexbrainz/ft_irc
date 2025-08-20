@@ -3,7 +3,7 @@
 
 Done by <strong>@Rexbrainz</strong>, <strong>@Thopterek</strong>, and <strong>@cuhlig</strong>.
 
-<h2>Following rules required in 42 school with sweet additions from us</h2>
+<h2>Following rules required in 42 school</h2>
 
 We also made a bonus that uses the DCC protocol used by irssi, allowing bot to transfer chosen files and act as client.
 
