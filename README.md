@@ -50,5 +50,3 @@ Handles various IRC commands per the subject and bonus
 [More modern take on client protocol, with some proper updates](https://modern.ircdocs.horse/)
 
 If you would like to make this project or similiar choose your reference client wisely.
-
-If you are going to choose the irssi [go for the source code, and good luck!](https://github.com/irssi/irssi)
