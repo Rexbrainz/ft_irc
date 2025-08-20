@@ -1,7 +1,6 @@
 IRC Server working with reference irssi client
 done by myself @Rexbrainz, @Thopterek, and @cuhlig, below you can see the basic usage showcase
 
-showcase
 Following rules required in 42 school with sweet additions from us
 We also made a bonus that uses the DCC protocol used by irssi, allowing bot to transfer chosen files and act as client.
 
