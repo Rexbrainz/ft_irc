@@ -1,5 +1,5 @@
 
-<h1>The Project is an IRC Server that works with irssi as its reference client</h1>
+<h1>An IRC Server with irssi as its reference client</h1>
 
 Done by <strong>@Rexbrainz</strong>, <strong>@Thopterek</strong>, and <strong>@cuhlig</strong>.
 
