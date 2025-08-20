@@ -1,23 +1,57 @@
-https://datatracker.ietf.org/doc/html/rfc2813
+IRC Server working with reference irssi client
+done by myself @Rexbrainz, @Thopterek, and @cuhlig, below you can see the basic usage showcase
 
-https://www.rfc-editor.org/rfc/rfc2812.html
+showcase
+Following rules required in 42 school with sweet additions from us
+We also made a bonus that uses the DCC protocol used by irssi, allowing bot to transfer chosen files and act as client.
 
-https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-gb-871913.pdf
+DCC
+Project required to follow the IRC protocol, allowing us to create a working server.
+Handling multiple connections at the same time, without blocking sockets
 
-https://medium.com/@mohcin.ghalmi/irc-server-internet-relay-chat-bd08e4f469f8
+Handling various IRC commands per the subject and bonus
 
+PASS / USER / NICK: to register the user with all of the informations
+PRIVMSG: allowing for private message and group chats
+Operations related to channels and its operators:
+JOIN: allowing to create (first person) or join existing channel
+INVITE: inviting another user to channel
+TOPIC: changing the channel descritption
+KICK: ban a connected client from a channel
+MODE, with varius sub modes setting (prefix +) and removing them (prefix -):
+i: channels is set to invite only
+t: allowing non operators to change topic
+k: using the password to join the channel
+o: give operator privilage to another user (usage of MODE)
+l: limiting the number of clients on channel
+Bot that handles the file transfer and gets all needed information for DCC
+Setting up environment through docker with irssi for ease of use
+talk
+Makefile instructions
+make: to compile the server
+./ircserv port-number-to-be-used-by-server server-password-required-to-connect
+make bot: to compile the bot
+./ircbot, and then go through shown instructions to set it up:
+choosing the name for the bot and channel he will create
+file to transfer or txt file which content you want to receive in private message
+description that will help understand to other users what they receive
+make irssi-docker: to start the docker with installed irssi
+make new-term: using running docker to create new terminals with irssi
+make clean-docker / make fcleanbot / make fclean: to cleanup after use
+ft_irc
+Used reference
+RFC 2813, talking about the IRC server protocol
 
-/connect -4 -! -nocap -noautosendcmd 10.12.7.9 6667 123
+RFC 2812, describing the IRC client protocol
 
+NASA-GB-871913, taking the good practices for safety critical code, keep server running at all costs
 
-10.12.7.9
-nc -v 10.12.4.X 6667
-PASS 123\r\n
-NICK test\r\n
-USER test * 0 real\r\n
+Great general introduction to the project
 
-make irssi-docker
+More modern take on client protocol, with some proper updates
 
-also control n or p in irssi client to swap taps
+I would love to add here the irssi documentation but sadly its bad.
 
-USER test * 0 :real name^M
+If you would like to make this project or similiar choose your reference client wisely.
+
+If you are going to choose the irssi go for the source code, and good luck!
